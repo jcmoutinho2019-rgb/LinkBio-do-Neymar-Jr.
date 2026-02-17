@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neymar Jr | LinkBio</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Ysabeau+Infant:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Ícones Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- CSS Principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SEÇÃO BANNER -->
+    <section class="secao-banner">
+        <!-- Vídeo de Fundo -->
+        <video autoplay muted loop playsinline class="video-fundo">
+            <source src="video/videoneymar.mp4" type="video/mp4">
+        </video>
+
+        <div class="container-info">
+            <!-- Container da Foto com Borda Gradiente -->
+            <div class="foto-container">
+                <div class="foto-perfil">
+                    <img src="assets/neymar.jpg" alt="Neymar Jr">
+                </div>
+            </div>
+
+            <!-- Título com Tarja e Ícone Verificado -->
+            <h1 class="titulo">
+                Neymar Jr <img src="assets/verificado.png" alt="Perfil Verificado" class="icone-verificado">
+            </h1>
+
+            <!-- Links das Redes Sociais -->
+            <nav class="links-sociais">
+                <a href="https://www.youtube.com/@NeymarJrReal" target="_blank" class="link-social">
+                    <i class="fa-brands fa-youtube"></i> Siga meu canal no Youtube
+                </a>
+                <a href="https://www.instagram.com/NeymarJrReal" target="_blank" class="link-social">
+                    <i class="fa-brands fa-instagram"></i> Me siga no Instagram
+                </a>
+                <a href="https://twitter.com/neymarjr" target="_blank" class="link-social">
+                    <i class="fa-brands fa-twitter"></i> Me siga no Twitter
+                </a>
+                <a href="https://www.facebook.com/neymarjr" target="_blank" class="link-social">
+                    <i class="fa-brands fa-facebook"></i> Me siga no Facebook
+                </a>
+                <a href="https://www.twitch.tv/neymarjr" target="_blank" class="link-social">
+                    <i class="fa-brands fa-twitch"></i> Me siga na Twitch
+                </a>
+            </nav>
+        </div>
+    </section>
+
+    <!-- SEÇÃO ESTATÍSTICAS -->
+    <section class="secao-estatisticas">
+        <div class="container-estatisticas">
+            <h2 class="subtitulo">Estatísticas</h2>
+
+            <div class="tabela-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Times</th>
+                            <th>Temporadas</th>
+                            <th>Jogos</th>
+                            <th>Gols</th>
+                            <th>Assistências</th>
+                            <th>Títulos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Linha 1: Brasil -->
+                        <tr>
+                            <td class="time-cell" data-label="Brasil">
+                                <img src="assets/cbf.png" alt="Brasil"> Brasil
+                            </td>
+                            <td data-label="Temporadas">13</td>
+                            <td data-label="Jogos">124</td>
+                            <td data-label="Gols">77</td>
+                            <td data-label="Assistências">77</td>
+                            <td data-label="Títulos">2</td>
+                        </tr>
+                        <!-- Linha 2: Santos -->
+                        <tr>
+                            <td class="time-cell" data-label="Santos">
+                                <img src="assets/santos.png" alt="Santos"> Santos
+                            </td>
+                            <td data-label="Temporadas">5</td>
+                            <td data-label="Jogos">230</td>
+                            <td data-label="Gols">138</td>
+                            <td data-label="Assistências">77</td>
+                            <td data-label="Títulos">6</td>
+                        </tr>
+                        <!-- Linha 3: Barcelona -->
+                        <tr>
+                            <td class="time-cell" data-label="Barcelona">
+                                <img src="assets/barcelona.png" alt="Barcelona"> Barcelona
+                            </td>
+                            <td data-label="Temporadas">4</td>
+                            <td data-label="Jogos">186</td>
+                            <td data-label="Gols">105</td>
+                            <td data-label="Assistências">77</td>
+                            <td data-label="Títulos">8</td>
+                        </tr>
+                        <!-- Linha 4: PSG -->
+                        <tr>
+                            <td class="time-cell" data-label="PSG">
+                                <img src="assets/psg.png" alt="PSG"> PSG
+                            </td>
+                            <td data-label="Temporadas">6</td>
+                            <td data-label="Jogos">173</td>
+                            <td data-label="Gols">118</td>
+                            <td data-label="Assistências">77</td>
+                            <td data-label="Títulos">13</td>
+                        </tr>
+                        <!-- Linha 5: Al-Hilal -->
+                        <tr>
+                            <td class="time-cell" data-label="Al-Hilal">
+                                <img src="assets/alhilal.png" alt="Al-Hilal"> Al-Hilal
+                            </td>
+                            <td data-label="Temporadas">1</td>
+                            <td data-label="Jogos">0</td>
+                            <td data-label="Gols">0</td>
+                            <td data-label="Assistências">77</td>
+                            <td data-label="Títulos">0</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

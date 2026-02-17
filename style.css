@@ -1,0 +1,540 @@
+/* ===== RESET E ESTILOS GLOBAIS ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Ysabeau Infant', sans-serif;
+}
+
+/* ===== VARIÁVEIS DE COR ===== */
+:root {
+    --branco: #fff;
+    --branco-transparente: #ffffffcc;
+    --preto: #000000;
+    --preto-transparente: #000000cc;
+    --preto-sombra: #0200006e;
+    --amarelo-brasil: #ffdf00;
+    --verde-brasil: #009c3b;
+    --azul-tabela: #0000cc;
+    --glass-bg: rgba(0, 0, 0, 0.7);
+}
+
+/* ===== SEÇÃO BANNER ===== */
+.secao-banner {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 40px 0;
+}
+
+/* Vídeo de Fundo */
+.video-fundo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* Container das Informações */
+.container-info {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 768px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(3px);
+    margin: 40px auto;
+}
+
+/* ===== FOTO DE PERFIL COM BORDA GRADIENTE ===== */
+.foto-container {
+    width: 215px;
+    height: 215px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, var(--amarelo-brasil), var(--verde-brasil));
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.foto-perfil {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--branco);
+}
+
+.foto-perfil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ===== TÍTULO COM TARJA E ÍCONE ===== */
+.titulo {
+    font-family: 'Ysabeau Infant', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--branco);
+    text-shadow: 3px 6px 1px var(--preto);
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+/* Tarja Gradiente abaixo do "Ne" */
+.titulo::before {
+    content: "";
+    position: absolute;
+    bottom: 5px;
+    left: 0px;
+    width: 65px;
+    height: 8px;
+    background: linear-gradient(90deg, var(--amarelo-brasil), var(--verde-brasil));
+    border-radius: 4px;
+    z-index: -1;
+}
+
+.icone-verificado {
+    width: 28px;
+    height: 28px;
+    vertical-align: middle;
+}
+
+/* ===== LINKS DAS REDES SOCIAIS ===== */
+.links-sociais {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.link-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    padding: 14px 10px;
+    background-color: var(--preto-sombra);
+    color: var(--branco);
+    font-family: 'Ysabeau Infant', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+/* Cores dos ícones das redes sociais */
+.link-social .fa-youtube {
+    color: #ff0000;
+    font-size: 1.4rem;
+}
+
+.link-social .fa-instagram {
+    color: #e4405f;
+    font-size: 1.4rem;
+}
+
+.link-social .fa-twitter {
+    color: #1DA1F2;
+    font-size: 1.4rem;
+}
+
+.link-social .fa-facebook {
+    color: #1877f2;
+    font-size: 1.4rem;
+}
+
+.link-social .fa-twitch {
+    color: #9146ff;
+    font-size: 1.4rem;
+}
+
+/* Efeito Hover nos Links */
+.link-social:hover {
+    background-color: var(--branco);
+    color: var(--preto);
+    border-color: var(--preto);
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Mantém a cor dos ícones no hover ou muda para preto */
+.link-social:hover i {
+    color: var(--preto);
+}
+
+/* ===== SEÇÃO ESTATÍSTICAS ===== */
+.secao-estatisticas {
+    width: 100%;
+    min-height: 100vh;
+    background-image: url('assets/imagem-de-fundo.jpg');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.container-estatisticas {
+    width: 55%;
+    max-width: 1200px;
+    padding: 50px;
+    border-radius: 20px;
+    backdrop-filter: blur(2px);
+    margin: 0 auto;
+}
+
+.subtitulo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--branco);
+    text-shadow: 3px 6px 1px var(--preto);
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* ===== TABELA ZEBRADA - VERSÃO DESKTOP ===== */
+.tabela-wrapper {
+    overflow-x: auto;
+    width: 100%;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse; /* Remove espaços entre células */
+    font-family: 'Montserrat', sans-serif;
+    color: var(--branco);
+    text-align: center;
+    table-layout: fixed; /* fixed para controlar as larguras */
+}
+
+/* Cabeçalho da Tabela */
+thead tr {
+    background-color: var(--glass-bg);
+    color: var(--branco);
+}
+
+th {
+    padding: 15px 10px;
+    font-weight: 700;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+/* Definição das larguras das colunas */
+/*th:nth-child(1), td:nth-child(1) { width: 18%; } /* Times */
+th:nth-child(2), td:nth-child(2) { width: 18%; } /* Temporadas */
+th:nth-child(3), td:nth-child(3) { width: 12%; } /* Jogos */
+th:nth-child(4), td:nth-child(4) { width: 12%; } /* Gols */
+th:nth-child(5), td:nth-child(5) { width: 18%; } /* Assistências */
+th:nth-child(6), td:nth-child(6) { width: 12%; } /* Títulos - maior espaço */
+
+/* Corpo da Tabela */
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+/* Efeito Zebrado */
+tbody tr:nth-child(odd) {
+    background-color: var(--branco-transparente);
+    color: var(--preto);
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--glass-bg);
+    color: var(--branco);
+}
+
+td {
+    padding: 15px 8px;
+    border: 3px solid rgba(255,255,255,0.1);
+    font-size: 1rem;
+    word-wrap: break-word; /* Quebra palavras longas se necessário */
+}
+
+/* Estilo Especial para a Célula do Time (Primeira Coluna) */
+.time-cell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: flex-start;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.time-cell img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Ajuste de cor das células de time para linhas ímpares */
+tbody tr:nth-child(odd) .time-cell {
+    color: var(--preto);
+}
+
+/* Ajuste de cor das células de time para linhas pares */
+tbody tr:nth-child(even) .time-cell {
+    color: var(--branco);
+}
+
+/* ===== TABELA RESPONSIVA COM DATA-LABEL ===== */
+@media (max-width: 768px) {
+    /* Esconde o cabeçalho da tabela */
+    table thead {
+        display: none;
+    }
+    
+    table, table tbody, table tr, table td {
+        display: block;
+        width: 140%;
+    }
+    
+    table tr {
+        margin-bottom: 20px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    table td {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 15px;
+        text-align: right;
+        border: none;
+        border-bottom: 2px solid #dddddd;
+    }
+    
+    table td:last-child {
+        border-bottom: none;
+    }
+    
+    /* Adiciona o label antes de cada célula usando data-label */
+    table td::before {
+        content: attr(data-label);
+        font-weight: 700;
+        text-align: left;
+        padding-right: 15px;
+        color: var(--preto);
+    }
+    
+    /* Ajuste especial para a célula do time */
+    .time-cell {
+        display: flex !important;
+        justify-content: space-between !important;
+        text-align: right;
+        white-space: normal;
+    }
+    
+    .time-cell img {
+        width: 30px;
+        height: 30px;
+        margin-right: 5px;
+    }
+    
+    /* Mantém o efeito zebrado nas linhas convertidas */
+    tbody tr:nth-child(odd) {
+        background-color: var(--preto);
+    }
+    
+    tbody tr:nth-child(even) {
+        background-color: var(--branco);
+    }
+    
+    /* Ajuste de cores para os labels */
+    tbody tr:nth-child(odd) td::before {
+        color: var(--amarelo-brasil); /* Amarelo para contraste no fundo preto */
+        font-weight: 700;
+    }
+    
+    tbody tr:nth-child(even) td::before {
+        color: var(--verde-brasil); /* Verde para contraste no fundo branco */
+        font-weight: 700;
+    }
+    
+    tbody tr:nth-child(odd) td {
+        color: var(--branco);
+        border-bottom-color: #444444;
+    }
+    
+    tbody tr:nth-child(even) td {
+        color: var(--preto);
+        border-bottom-color: #dddddd;
+    }
+    
+    /* Ajuste especial para a célula do time nas linhas ímpares */
+    tbody tr:nth-child(odd) .time-cell {
+        color: var(--branco);
+    }
+    
+    tbody tr:nth-child(odd) .time-cell img {
+        filter: brightness(0) invert(1); /* Inverte a cor da imagem para fundo escuro */
+    }
+}
+
+/* ===== RESPONSIVIDADE GERAL ===== */
+
+/* Ajuste para telas médias (tablets) */
+@media (max-width: 992px) {
+    .container-estatisticas {
+        max-width: 95%;
+        padding: 40px 30px;
+    }
+    
+    .subtitulo {
+        font-size: 3rem;
+        margin-bottom: 40px;
+    }
+    
+    /* Mantém a tabela normal para tablets */
+    th, td {
+        padding: 12px 6px;
+        font-size: 0.9rem;
+    }
+    
+    .time-cell img {
+        width: 24px;
+        height: 24px;
+    }
+    
+    th:nth-child(1), td:nth-child(1) { width: 20%; }
+    th:nth-child(2), td:nth-child(2) { width: 10%; }
+    th:nth-child(3), td:nth-child(3) { width: 10%; }
+    th:nth-child(4), td:nth-child(4) { width: 10%; }
+    th:nth-child(5), td:nth-child(5) { width: 20%; }
+    th:nth-child(6), td:nth-child(6) { width: 30%; }
+}
+
+/* Ajuste para dispositivos móveis (já incluímos a transformação da tabela acima) */
+@media (max-width: 768px) {
+    /* Ajustes na Seção Banner */
+    .container-info {
+        width: 95%;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+    
+    .foto-container {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .foto-perfil {
+        width: 165px;
+        height: 165px;
+    }
+    
+    .titulo {
+        font-size: 2.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .titulo::before {
+        width: 50px;
+        height: 6px;
+        bottom: 3px;
+    }
+    
+    .icone-verificado {
+        width: 22px;
+        height: 22px;
+    }
+    
+    .link-social {
+        font-size: 1rem;
+        padding: 12px 8px;
+    }
+    
+    /* Ajustes na Seção Estatísticas */
+    .secao-estatisticas {
+        padding: 40px 15px;
+    }
+    
+    .container-estatisticas {
+        padding: 30px 20px;
+    }
+    
+    .subtitulo {
+        font-size: 2.2rem;
+        margin-bottom: 30px;
+    }
+}
+
+/* Ajuste para telas muito pequenas */
+@media (max-width: 480px) {
+    .container-info {
+        padding: 20px 15px;
+    }
+    
+    .foto-container {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .foto-perfil {
+        width: 135px;
+        height: 135px;
+    }
+    
+    .titulo {
+        font-size: 2rem;
+    }
+    
+    .link-social {
+        font-size: 0.9rem;
+        padding: 10px 6px;
+    }
+    
+    .subtitulo {
+        font-size: 1.8rem;
+    }
+    
+    /* Ajustes finos na tabela responsiva */
+    table td {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+    
+    table td::before {
+        font-size: 0.85rem;
+    }
+    
+    .time-cell img {
+        width: 25px;
+        height: 25px;
+    }
+}
